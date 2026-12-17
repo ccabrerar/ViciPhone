@@ -131,6 +131,9 @@
 		<!--<script src="js/adapter.js"></script>-->
 		<script src="https://webrtc.github.io/adapter/adapter-latest.js"></script>
 
+		<!-- Lowercases the SDP fingerprint hash name, Firefox 162 rejects "SHA-256" -->
+		<script src="js/fix_fingerprint.js"></script>
+
 		<!-- SIP.js library, included from CDN. If you need it offline, uncomment the next line -->
 		<script src="https://cdn.jsdelivr.net/npm/sip.js@0.15.11/dist/sip-0.15.11.min.js"></script>
 
